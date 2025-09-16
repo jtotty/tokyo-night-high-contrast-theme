@@ -1,0 +1,51 @@
+{
+  "name": "tokyo-night-high-contrast",
+  "displayName": "Tokyo Night High Contrast",
+  "description": "High-contrast dark theme based on Tokyo Night by Enkia",
+  "version": "0.1.0",
+  "publisher": "jtotty",
+  "author": "jtotty",
+  "license": "MIT",
+  "keywords": [
+      "theme",
+      "contrast",
+      "high-contrast",
+      "dark",
+      "light",
+      "tokyo",
+      "clean"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://github.com/jtotty/tokyo-night-high-contrast",
+  "repository": {
+      "type": "git",
+      "url": "https://github.com/jtotty/tokyo-night-high-contrast"
+  },
+  "bugs": {
+      "url": "https://github.com/jtotty/tokyo-night-high-contrast/issues"
+  },
+  "galleryBanner": {
+      "color": "#1f2335",
+      "theme": "dark"
+  },
+  "engines": {
+      "vscode": "^1.17.0"
+  },
+  "categories": [
+      "Themes",
+      "Other"
+  ],
+  "contributes": {
+      "themes": [
+          {
+              "label": "Tokyo Night High Contrast",
+              "uiTheme": "vs-dark",
+              "path": "./themes/tokyo-night-high-contrast-color-theme.json"
+          }
+      ]
+  },
+  "scripts": {
+      "package": "vsce package",
+      "publish": "vsce publish"
+  }
+}
